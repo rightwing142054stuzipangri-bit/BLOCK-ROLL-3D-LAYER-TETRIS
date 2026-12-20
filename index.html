@@ -394,4 +394,12 @@ resetGame();
 animate();
 </script>
 </body>
+  <audio id="bgm" src="./bgm.mp3" loop preload="auto"></audio>
+<script>
+  document.addEventListener("pointerdown", () => {
+    const bgm = document.getElementById("bgm");
+    bgm.volume = 0.4;
+    bgm.play().catch(() => {});
+  }, { once: true });
+</script>
 </html>
